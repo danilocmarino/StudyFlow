@@ -1,0 +1,73 @@
+/* Global design settings */
+
+:root {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #334155;
+  background-color: #f1f5f9;
+  color-scheme: light;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Consistent element sizing */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Page layout */
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Typography */
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Consistent form typography */
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+/* Accessible text selection */
+
+::selection {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+/* Disabled button appearance */
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
